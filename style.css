@@ -1,0 +1,133 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f2e8cf;
+  padding: 1rem;
+}
+
+.container {
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 1rem;
+  min-height: 45vh;
+  width: 100%;
+  max-width: 400px;
+}
+
+form {
+  margin: 2rem 0 1rem 0;
+}
+
+form select,
+button,
+input {
+  width: 100%;
+  border: none;
+  outline: none;
+  border-radius: 0.75rem;
+}
+
+form input {
+  border: 1px solid lightgray;
+  font-size: 1rem;
+  height: 3rem;
+  padding-left: 0.5rem;
+}
+
+.dropdown {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 2rem;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.dropdown i {
+  font-size: 1.5rem;
+  margin-top: 1rem;
+  transform: rotate(0deg);
+  transition: transform 0.3s ease;
+}
+
+.select-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 6rem;
+  border-radius: 0.5rem;
+  border: 1px solid lightgray;
+  padding: 0.25rem;
+}
+
+.select-container img {
+  max-width: 2rem;
+}
+
+.select-container select {
+  font-size: 1rem;
+  width: auto;
+  margin-left: 0.5rem;
+}
+
+.msg {
+  margin: 2rem 0;
+  text-align: center;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+form button {
+  height: 3rem;
+  background-color: #ef233c;
+  color: #fff;
+  font-size: 1.15rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+form button:hover {
+  background-color: #d90429;
+}
+
+/* ✅ Responsive Design */
+@media (max-width: 480px) {
+  .container {
+    padding: 1.5rem;
+  }
+
+  .dropdown {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .dropdown i {
+    transform: rotate(90deg);
+    align-self: center;
+  }
+
+  .select-container {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .select-container select {
+    flex: 1;
+  }
+
+  .msg {
+    font-size: 0.95rem;
+  }
+
+  form button {
+    font-size: 1rem;
+  }
+}
